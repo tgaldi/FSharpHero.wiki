@@ -1,5 +1,7 @@
 After spending time trying to customize emacs/spacemacs/gvim only to miss Visual Studio intellisense and debugger, I decided to go the opposite way - modify Visual Studio to work more like Casey's editor.
 
+![](http://imgur.com/a/gXDh1)
+
 # I use the following extensions:
 
 ## Clean up VS UI for a simple text editor look:
@@ -38,3 +40,8 @@ PowerMode - turn off screen shake and its a nice visual cue if you undo multiple
 Trim line ends on save - no more line ending warnings
 
 Indent Guides - nice customization, i like them.
+
+Visual Assist - some nice stuff but you gotta pay for it
+
+### Misc
+I also went through the various visual studio options menu disabling things and binding keys.
