@@ -30,7 +30,7 @@ TabGroupJumperVSIX - set a hotkey to send file to split view, then hotkey this t
 
 VsVim - Text editing in Vim > Emacs. Come at me
 
-## Extras
+## Extras:
 Smooth Caret - so smooth
 
 Text Sharp - so sharp
@@ -43,5 +43,7 @@ Indent Guides - nice customization, i like them.
 
 Visual Assist - some nice stuff but you gotta pay for it
 
-### Misc
-I also went through the various visual studio options menu disabling things and binding keys.
+### Misc:
+I had to go through the various visual studio options menus disabling things and binding keys.
+I setup TouchCursor with space+hjkl (vim movement keys) which is nice bc I built an Atreus.
+I also stuck VIFM inside ConEmu and use quake-mode if I need to browse directories. I made a batch script to send source files to the active visual studio - http://q2a.vifm.info/203/emacs-like-dired-or-helm-incremental-search-and-complete
