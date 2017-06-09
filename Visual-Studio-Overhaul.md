@@ -1,6 +1,6 @@
 After spending time trying to customize emacs/spacemacs/gvim only to miss Visual Studio intellisense and debugger, I decided to go the opposite way - modify Visual Studio to work more like Casey's editor.
 
-![(http://imgur.com/a/gXDh1)]
+![](https://i.imgur.com/OQLnnqn.png)
 
 # I use the following extensions:
 
