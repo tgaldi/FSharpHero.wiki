@@ -17,15 +17,24 @@ File Path on Footer
 VSNav - fuzzy finder
 
 Remarker - Customizable comments like Casey's TODO/Imporant etc.
+
 License File Manager - Auto add custom license file on save
+
 Output enhancer - colorize output
+
 VSColorOutput - colorize output
+
 TabGroupJumperVSIX - set a hotkey to send file to split view, then hotkey this to jump between panes
+
 VsVim - Text editing in Vim > Emacs. Come at me
 
 ## Extras
 Smooth Caret - so smooth
+
 Text Sharp - so sharp
+
 PowerMode - turn off screen shake and its a nice visual cue if you undo multiple things
+
 Trim line ends on save - no more line ending warnings
+
 Indent Guides - nice customization, i like them.
