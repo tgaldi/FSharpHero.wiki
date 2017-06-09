@@ -45,5 +45,8 @@ Visual Assist - some nice stuff but you gotta pay for it
 
 ### Misc:
 I had to go through the various visual studio options menus disabling things and binding keys.
-I setup TouchCursor with space+hjkl (vim movement keys) which is nice bc I built an Atreus.
-I also stuck VIFM inside ConEmu and use quake-mode if I need to browse directories. I made a batch script to send source files to the active visual studio - http://q2a.vifm.info/203/emacs-like-dired-or-helm-incremental-search-and-complete
+
+I setup TouchCursor to bind arrows to space+hjkl (vim movement keys) which is nice because I built an Atreus (40% keyboard).
+
+I also stuck VIFM inside ConEmu and use quake-mode if I need to browse directories. I made a batch script to send source 
+files to the active visual studio - http://q2a.vifm.info/203/emacs-like-dired-or-helm-incremental-search-and-complete
